@@ -41,3 +41,6 @@ Thumbs.db
 # Data pending redistribution permission
 backend/data/raw/
 backend/data/processed/
+
+# Personal development notes
+notes.txt
